@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>3D 室内家居设计可视化系统</title>
+  <link rel="stylesheet" href="styles.css">
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://unpkg.com/three@0.183.2/build/three.module.js",
+        "three/addons/": "https://unpkg.com/three@0.183.2/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <div id="app">
+    <header class="header">
+      <h1>🏠 3D 室内家居设计可视化</h1>
+      <p class="subtitle">交互式室内空间设计工具</p>
+    </header>
+
+    <main class="main-content">
+      <div id="canvas-container" class="canvas-container"></div>
+
+      <aside class="sidebar">
+        <div class="panel">
+          <h3>🪑 家具库</h3>
+          <div class="furniture-grid">
+            <button class="furniture-btn" data-type="sofa">
+              <span>🛋️</span>
+              <span>沙发</span>
+            </button>
+            <button class="furniture-btn" data-type="table">
+              <span>🪑</span>
+              <span>餐桌</span>
+            </button>
+            <button class="furniture-btn" data-type="bed">
+              <span>🛏️</span>
+              <span>床</span>
+            </button>
+            <button class="furniture-btn" data-type="lamp">
+              <span>💡</span>
+              <span>台灯</span>
+            </button>
+            <button class="furniture-btn" data-type="plant">
+              <span>🪴</span>
+              <span>盆栽</span>
+            </button>
+            <button class="furniture-btn" data-type="tv">
+              <span>📺</span>
+              <span>电视</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="panel">
+          <h3>🎨 材质选择</h3>
+          <div class="material-options">
+            <button class="material-btn active" data-color="#8B4513">木质</button>
+            <button class="material-btn" data-color="#D2B48C">米色</button>
+            <button class="material-btn" data-color="#696969">灰色</button>
+            <button class="material-btn" data-color="#2F4F4F">深绿</button>
+            <button class="material-btn" data-color="#1C1C1C">黑色</button>
+          </div>
+        </div>
+
+        <div class="panel">
+          <h3>✏️ 操作</h3>
+          <ul class="instructions">
+            <li>🖱️ <strong>左键拖拽</strong> - 旋转视角</li>
+            <li>🖱️ <strong>右键拖拽</strong> - 平移视角</li>
+            <li>🖱️ <strong>滚轮</strong> - 缩放</li>
+            <li>📍 <strong>点击家具</strong> - 选中并移动</li>
+            <li>⌫ <strong>Delete</strong> - 删除选中家具</li>
+          </ul>
+        </div>
+      </aside>
+    </main>
+
+    <footer class="footer">
+      <span id="info">就绪</span>
+      <span>家具数量: <span id="furniture-count">0</span></span>
+    </footer>
+  </div>
+
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>

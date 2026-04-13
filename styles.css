@@ -1,0 +1,155 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #0a0a0a;
+  color: #fff;
+  overflow: hidden;
+}
+
+#app {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  padding: 1rem 2rem;
+  text-align: center;
+  border-bottom: 2px solid #0f3460;
+}
+
+.header h1 {
+  font-size: 1.8rem;
+  background: linear-gradient(90deg, #00d9ff, #00ff88);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.subtitle {
+  color: #888;
+  font-size: 0.9rem;
+  margin-top: 0.3rem;
+}
+
+.main-content {
+  flex: 1;
+  display: flex;
+  position: relative;
+}
+
+.canvas-container {
+  flex: 1;
+  background: #111;
+}
+
+.sidebar {
+  width: 280px;
+  background: #1a1a2e;
+  padding: 1rem;
+  overflow-y: auto;
+  border-left: 2px solid #0f3460;
+}
+
+.panel {
+  background: #16213e;
+  border-radius: 12px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+
+.panel h3 {
+  color: #00d9ff;
+  margin-bottom: 0.8rem;
+  font-size: 1rem;
+}
+
+.furniture-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.5rem;
+}
+
+.furniture-btn {
+  background: #1a1a2e;
+  border: 2px solid #0f3460;
+  border-radius: 8px;
+  padding: 0.8rem;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.3rem;
+  transition: all 0.3s;
+  color: #fff;
+}
+
+.furniture-btn:hover {
+  border-color: #00d9ff;
+  background: #0f3460;
+  transform: translateY(-2px);
+}
+
+.furniture-btn span:first-child {
+  font-size: 1.5rem;
+}
+
+.furniture-btn span:last-child {
+  font-size: 0.75rem;
+}
+
+.material-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.material-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 3px solid transparent;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.material-btn.active {
+  border-color: #00d9ff;
+  transform: scale(1.1);
+}
+
+.instructions {
+  list-style: none;
+  font-size: 0.8rem;
+  color: #aaa;
+}
+
+.instructions li {
+  padding: 0.3rem 0;
+  border-bottom: 1px solid #0f3460;
+}
+
+.instructions li:last-child {
+  border-bottom: none;
+}
+
+.footer {
+  background: #1a1a2e;
+  padding: 0.8rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.85rem;
+  color: #888;
+  border-top: 2px solid #0f3460;
+}
+
+#info {
+  color: #00ff88;
+}
